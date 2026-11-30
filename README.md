@@ -3,6 +3,10 @@
 
 # Mythos 5.2 Gatekeeper
 
+![The Gatekeeper workbench: the case queue, an account takeover case and the decision panel](docs/screenshot.png)
+
+**My part:** I built the cases from my work as a fraud investigator, decided what gets checked and what each verdict is, and reviewed every output. Claude Code wrote the code.
+
 A simulated review desk for access cases in the launch week of Claude Fable 5.2 and Claude Mythos 5.2. It is one HTML file. It makes no network calls and all of its data is invented.
 
 **Independent concept prototype. Not affiliated with, endorsed by or connected to Anthropic.** Every organization, person and log line is synthetic. The program rules are paraphrased from public program pages read on 11 Nov 2026 and can be out of date. The desk procedures and the telemetry schema are simulated.
@@ -14,6 +18,13 @@ A simulated review desk for access cases in the launch week of Claude Fable 5.2 
 - **The output.** Each decision feeds a week 1 report. The report names three gaps in the written runbook and gives a checklist change and a detection rule in SQL and Splunk SPL for each gap.
 
 ## The five cases
+
+Terms used in the table:
+
+- **CVP / LSVP:** Cyber Verification Program and Life Sciences Verification Program, the two programs that grant Mythos 5.2 access.
+- **BAA / PHI:** a Business Associate Agreement is the HIPAA contract that lets an organization handle protected health information (PHI).
+- **ASN:** autonomous system number, the ID of the network an IP address belongs to, such as a campus or a hosting provider.
+- **SPL:** Splunk's Search Processing Language. Each check in the workbench is written in both SQL and SPL.
 
 | Case | Request | Telemetry checked (SQL and Splunk SPL) | Reference decision | Gap |
 |---|---|---|---|---|
